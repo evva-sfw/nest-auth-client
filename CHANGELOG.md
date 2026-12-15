@@ -1,4 +1,4 @@
-## [2.0.1](https://github.com/evva-sfw/nest-auth-client/compare/1.0.11...2.0.1) - 2026-10-08
+## [2.0.2](https://github.com/evva-sfw/nest-auth-client/compare/1.0.11...2.0.2) - 2026-10-08
 
 ### 🧹 Chore
 
