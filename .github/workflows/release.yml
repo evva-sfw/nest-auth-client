@@ -230,7 +230,6 @@ jobs:
           shopt -s globstar
           echo '::group:: Start build'
           npm ci
-          npm run build
           npm pack
           UPLOAD_ASSET=$(find "${{ github.workspace }}" -maxdepth 1 -type f -name '*.tgz')
 

@@ -26,7 +26,8 @@
     "client"
   ],
   "scripts": {
-    "build": "rimraf dist && npx nest build",
+    "prebuild": "rimraf dist *.tsbuildinfo",
+    "build": "npx nest build",
     "format": "npx prettier --write \"src/**/*.ts\"",
     "lint": "npx eslint -c eslint.config.ts",
     "lint:fix": "npm run lint -- --fix ",
@@ -35,7 +36,7 @@
     "test:watch": "vitest --watch",
     "test:cov": "vitest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
-    "prepack": "npx nest build"
+    "prepack": "npm run build"
   },
   "peerDependencies": {
     "@nestjs/common": "^12.0.2",
