@@ -4,7 +4,6 @@
   "description": "An Auth Service Client for Nest.js",
   "main": "dist/index.js",
   "types": "dist/types/index.d.ts",
-  "type": "module",
   "files": [
     "dist",
     "package.json",
