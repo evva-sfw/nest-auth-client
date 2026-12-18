@@ -15,8 +15,7 @@ export class AuthClientService {
   private readonly logger = new Logger('AuthClientService');
   private authToken?: string;
   private vault?: NodeVault.client;
-  constructor(@Inject(MODULE_OPTIONS_TOKEN) private authClientModuleOptions: AuthClientModuleOptions) {
-  }
+  constructor(@Inject(MODULE_OPTIONS_TOKEN) private authClientModuleOptions: AuthClientModuleOptions) {}
 
   /**
    * Fetch the vault token.
