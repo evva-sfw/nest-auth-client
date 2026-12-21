@@ -2,8 +2,8 @@ import {
   Global,
   Module,
 } from '@nestjs/common';
-import { AuthClientService } from './authclient.service';
-import { ConfigurableModuleClass, MODULE_OPTIONS_TOKEN } from './authclient.module-definition';
+import { AuthClientService } from './authclient.service.js';
+import { ConfigurableModuleClass, MODULE_OPTIONS_TOKEN } from './authclient.module-definition.js';
 
 @Global()
 @Module({
