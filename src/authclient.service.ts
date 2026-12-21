@@ -3,8 +3,8 @@ import { DateTime } from 'luxon';
 import * as crypto from 'node:crypto';
 
 import * as NodeVault from 'node-vault';
-import { MODULE_OPTIONS_TOKEN } from './authclient.module-definition';
-import { AuthClientModuleOptions } from './authclient.module-options';
+import { MODULE_OPTIONS_TOKEN } from './authclient.module-definition.js';
+import { AuthClientModuleOptions } from './authclient.module-options.js';
 
 const HKDF_HASH = 'sha256';
 const HKDF_DERIVED_KEY_BYTELENGTH = 32;

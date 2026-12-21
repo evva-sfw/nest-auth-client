@@ -1,6 +1,6 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { AuthClientService } from './authclient.service';
-import { AuthClientModule } from './authclient.module';
+import { AuthClientService } from './authclient.service.js';
+import { AuthClientModule } from './authclient.module.js';
 import { describe, beforeEach, it, expect } from "vitest";
 
 
