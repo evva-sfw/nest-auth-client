@@ -1,3 +1,8 @@
+## [2.0.4](https://github.com/evva-sfw/nest-auth-client/compare/2.0.3...2.0.4) - 2026-12-21
+
+### 🧹 Chore
+
+- *(ci)* Fix npm package prepack cmd and remove build from github w… ([#42](https://github.com/evva-sfw/nest-auth-client/pull/42))
 ## [2.0.2](https://github.com/evva-sfw/nest-auth-client/compare/1.0.11...2.0.2) - 2026-10-08
 
 ### 🧹 Chore
